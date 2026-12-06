@@ -10,5 +10,5 @@ path = "src/main.rs"
 [dependencies]
 winbridge-core = { path = "../core" }
 anyhow = "1"
-eframe = "0.37"
+eframe = "0.38"
 rfd = { version = "0.15", default-features = false, features = ["xdg-portal", "tokio"] }
